@@ -1,0 +1,33 @@
+
+
+
+#mainsection{
+    background-image: url(../scss/details/test.png);;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    font-family: "Roboto";
+    font-size: 44px;
+    font-weight: 900;
+}
+
+.button_wrapper{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.main_section_button{
+
+    font-family: "Roboto";
+    font-size: 16px;
+    font-weight: Bold;
+    margin-top: 30px;
+}
+
+.container{
+    width: 1630px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
