@@ -175,7 +175,7 @@ a {
 }
 
 .svg_icons:hover {
-  background-color: rgb(33, 150, 243);
+  background-color: rgb(24, 140, 232);
   fill: white;
   border-radius: 50%;
   transition-property: background-color;
@@ -250,12 +250,12 @@ a {
   bottom: -25px;
   width: 0;
   height: 4px;
-  background-color: #007bff;
+  background-color: rgb(24, 140, 232);
   transition: width 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .header_nav2:hover {
-  color: #007bff;
+  color: rgb(24, 140, 232);
 }
 
 .header_nav2:hover::after {
@@ -273,7 +273,7 @@ a {
 }
 
 .phone_number a:hover {
-  color: rgb(5, 184, 238);
+  color: rgb(24, 140, 232);
   cursor: pointer;
 }
 
@@ -284,7 +284,7 @@ a {
   height: 4px;
   left: 0;
   bottom: -25px;
-  background-color: #2196F3;
+  background-color: rgb(24, 140, 232);
   transition-duration: 250ms;
   transition-property: width;
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
@@ -339,6 +339,7 @@ a {
   transition-property: top bottom;
   transition-duration: 250ms;
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 2;
 }
 
 .backdrop.is-hidden {
@@ -415,7 +416,7 @@ a {
 }
 
 #username:hover {
-  border-color: rgb(33, 150, 243);
+  border-color: rgb(24, 140, 232);
   cursor: pointer;
 }
 
@@ -529,11 +530,11 @@ a {
 }
 
 .close_button_modal:hover {
-  color: rgb(33, 150, 243);
+  color: rgb(24, 140, 232);
 }
 
 #username:hover {
-  border-color: rgb(33, 150, 243);
+  border-color: rgb(24, 140, 232);
   cursor: pointer;
 }
 
@@ -549,7 +550,7 @@ a {
 }
 
 .contact_link:hover {
-  color: rgb(5, 184, 238);
+  color: rgb(24, 140, 232);
   cursor: pointer;
 }
 
@@ -593,7 +594,7 @@ a {
 }
 
 .svg_logo_footer:hover {
-  background-color: rgb(33, 150, 243);
+  background-color: rgb(24, 140, 232);
   border-radius: 50%;
   transition-property: background-color;
   transition-duration: 250ms;
@@ -634,7 +635,7 @@ a {
 }
 
 .button_subscribe {
-  background: #2196F3;
+  background: rgb(24, 140, 232);
   box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.15);
   border-radius: 4px;
   width: 220px;
